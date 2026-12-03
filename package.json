@@ -58,7 +58,7 @@
       "@simple-git/argv-parser": "2.0.1",
       "simple-git": "4.0.1",
       "proxy-addr": "2.0.8",
-      "tar": "7.5.21",
+      "tar": "7.5.24",
       "dompurify": "3.4.16",
       "katex": "0.18.2",
       "hono": "4.13.7",
